@@ -1,0 +1,352 @@
+/* assets/css/detail_motor.css */
+
+/* Motor Detail Image Styling */
+.motor-detail-img {
+    max-height: 400px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.motor-detail-img:hover {
+    transform: scale(1.02);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* Detail Table Styling */
+.detail-label {
+    font-weight: 600;
+    color: #495057;
+    min-width: 120px;
+    padding: 0.5rem 0;
+}
+
+.detail-value {
+    color: #212529;
+    padding: 0.5rem 0;
+}
+
+/* Price Tag Styling */
+.price-tag {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #0d6efd;
+    display: inline-block;
+    padding: 0.5rem 0;
+}
+
+/* Action Buttons Styling */
+.action-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.action-buttons .btn {
+    padding: 0.75rem 1.5rem;
+    font-weight: 500;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.action-buttons .btn-primary {
+    background-color: #0d6efd;
+    border-color: #0d6efd;
+}
+
+.action-buttons .btn-primary:hover {
+    background-color: #0b5ed7;
+    border-color: #0a58ca;
+    transform: translateY(-3px);
+    box-shadow: 0 7px 14px rgba(13, 110, 253, 0.25);
+}
+
+.action-buttons .btn-outline-secondary {
+    color: #6c757d;
+    border-color: #6c757d;
+}
+
+.action-buttons .btn-outline-secondary:hover {
+    background-color: #6c757d;
+    border-color: #6c757d;
+    color: white;
+    transform: translateY(-3px);
+    box-shadow: 0 7px 14px rgba(108, 117, 125, 0.25);
+}
+
+/* Card Styling */
+.dashboard-card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    margin-bottom: 25px;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.dashboard-card .card-header {
+    background-color: #fff;
+    border-bottom: 1px solid #f0f0f0;
+    padding: 1.25rem 1.5rem;
+}
+
+.dashboard-card .card-body {
+    padding: 1.5rem;
+}
+
+/* Section Title Styling */
+.section-title {
+    color: #2c3e50;
+    font-weight: 600;
+    margin-bottom: 0;
+    display: flex;
+    align-items: center;
+}
+
+.section-title i {
+    margin-right: 8px;
+}
+
+/* Motor Card Styling */
+.motor-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+    height: 100%;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.motor-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.motor-img {
+    height: 180px;
+    width: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.motor-card:hover .motor-img {
+    transform: scale(1.05);
+}
+
+.motor-card .card-body {
+    padding: 1.25rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.motor-card .card-title {
+    font-weight: 600;
+    margin-bottom: 0.75rem;
+    color: #2c3e50;
+}
+
+.motor-card .card-text {
+    color: #6c757d;
+    margin-bottom: 1rem;
+}
+
+/* Debug Info Styling */
+.debug-info {
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 15px;
+    font-family: monospace;
+    font-size: 12px;
+    border: 1px solid #ddd;
+    color: #495057;
+}
+
+.debug-info strong {
+    color: #d9534f;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.debug-info br {
+    margin-bottom: 4px;
+}
+
+/* Empty State Styling */
+.empty-state {
+    padding: 3rem 1rem;
+    text-align: center;
+}
+
+.empty-state i {
+    font-size: 3rem;
+    color: #adb5bd;
+    margin-bottom: 1rem;
+}
+
+.empty-state p {
+    color: #6c757d;
+    font-size: 1.1rem;
+}
+
+/* Badge Styling */
+.badge {
+    font-size: 0.75rem;
+    padding: 0.35em 0.65em;
+    border-radius: 4px;
+}
+
+/* Button Styling */
+.btn {
+    border-radius: 6px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background-color: #0d6efd;
+    border-color: #0d6efd;
+}
+
+.btn-primary:hover {
+    background-color: #0b5ed7;
+    border-color: #0a58ca;
+}
+
+.btn-outline-secondary {
+    color: #6c757d;
+    border-color: #6c757d;
+}
+
+.btn-outline-secondary:hover {
+    background-color: #6c757d;
+    border-color: #6c757d;
+    color: white;
+}
+
+/* Table Styling */
+.table-borderless {
+    margin-bottom: 0;
+}
+
+.table-borderless td {
+    padding: 0.5rem 0;
+    border: none;
+    vertical-align: middle;
+}
+
+.table-borderless tr:last-child td {
+    padding-bottom: 0;
+}
+
+/* Additional Utility Classes */
+.text-decoration-none {
+    text-decoration: none !important;
+}
+
+.w-100 {
+    width: 100% !important;
+}
+
+.h-100 {
+    height: 100% !important;
+}
+
+.mt-auto {
+    margin-top: auto !important;
+}
+
+/* Animation for cards */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.dashboard-card, .motor-card {
+    animation: fadeIn 0.5s ease-out;
+}
+
+/* Focus styles for accessibility */
+.btn:focus, .btn:focus-visible {
+    outline: 2px solid #0d6efd;
+    outline-offset: 2px;
+}
+
+.motor-card:focus-visible {
+    outline: 2px solid #0d6efd;
+    outline-offset: 2px;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .motor-detail-img {
+        max-height: 300px;
+    }
+    
+    .action-buttons {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .action-buttons .btn {
+        width: 100%;
+    }
+    
+    .price-tag {
+        font-size: 1.2rem;
+    }
+    
+    .dashboard-card .card-header {
+        padding: 1rem;
+    }
+    
+    .dashboard-card .card-body {
+        padding: 1rem;
+    }
+    
+    .section-title {
+        font-size: 1.2rem;
+    }
+    
+    .detail-label {
+        min-width: 100px;
+    }
+}
+
+@media (max-width: 576px) {
+    .motor-img {
+        height: 150px;
+    }
+    
+    .motor-card .card-title {
+        font-size: 1rem;
+    }
+    
+    .price-tag {
+        font-size: 1rem;
+    }
+    
+    .badge {
+        font-size: 0.65rem;
+    }
+    
+    .detail-label {
+        min-width: 90px;
+        font-size: 0.9rem;
+    }
+    
+    .detail-value {
+        font-size: 0.9rem;
+    }
+    
+    .motor-card .card-body {
+        padding: 1rem;
+    }
+}

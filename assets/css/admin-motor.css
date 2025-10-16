@@ -1,0 +1,83 @@
+.motor-img {
+    height: 80px;
+    width: 80px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.action-buttons .btn {
+    margin-right: 5px;
+    margin-bottom: 5px;
+}
+
+.harga-badge {
+    background-color: #f8f9fa;
+    border-radius: 5px;
+    padding: 5px 10px;
+    font-weight: bold;
+}
+
+.cc-badge {
+    background-color: #e9ecef;
+    border-radius: 15px;
+    padding: 3px 10px;
+    font-size: 0.8rem;
+}
+
+.modal-backdrop {
+    z-index: 1040 !important;
+}
+
+.modal {
+    z-index: 1050 !important;
+}
+
+.document-icon {
+    font-size: 1.5rem;
+    color: #6c757d;
+}
+
+.document-icon:hover {
+    color: #0d6efd;
+}
+
+.debug-info {
+    font-size: 0.7rem;
+    color: #6c757d;
+    word-break: break-all;
+}
+
+.no-image-container {
+    height: 80px;
+    width: 80px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #f8f9fa;
+    border: 1px dashed #dee2e6;
+    border-radius: 5px;
+    font-size: 0.7rem;
+    color: #6c757d;
+}
+
+.error-badge {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background-color: #dc3545;
+    color: white;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.7rem;
+    font-weight: bold;
+}
+
+.image-container {
+    position: relative;
+    display: inline-block;
+}
